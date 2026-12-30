@@ -1,3 +1,5 @@
+[bible.trth.app](https://bible.trth.app)
+
 ### Berean Bible
 
 This project endevours to be a Bible reader for the Berean Bible, as a PWA.
